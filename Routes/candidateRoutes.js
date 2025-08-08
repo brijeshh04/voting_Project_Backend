@@ -12,4 +12,5 @@ routercandidate.delete("/candidate/:id",jwtAuthMiddleware, dltCandidates)
 routercandidate.post("/vote/:candidateId",jwtAuthMiddleware, votefunction)
 routercandidate.get("/vote/count", getVotes)
 
+// exports all candidate 
 module.exports = routercandidate;
